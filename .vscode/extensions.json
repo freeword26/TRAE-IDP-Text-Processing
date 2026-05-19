@@ -28,6 +28,7 @@
         "ms-python.debugpy",
         "swmansion.react-native-ide",
         "sqlfluff.vscode-sqlfluff",
-        "mtxr.sqltools"
+        "mtxr.sqltools",
+        "skippingpetticoatconvent.git-graph-zh"
     ]
 }
