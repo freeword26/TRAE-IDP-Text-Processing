@@ -21,9 +21,11 @@
         "openai.chatgpt",
         "mhutchie.git-graph",
         "ms-vscode.powershell",
-        "detachhead.basedpyright",
         "ms-vscode-remote.vscode-remote-extensionpack",
         "ms-toolsai.jupyter-renderers",
-        "christian-kohler.npm-intellisense"
+        "christian-kohler.npm-intellisense",
+        "ms-python.vscode-python-envs",
+        "ms-python.debugpy",
+        "swmansion.react-native-ide"
     ]
 }
