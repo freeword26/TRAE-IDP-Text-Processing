@@ -1,0 +1,24 @@
+{
+    "recommendations": [
+        "docker.docker",
+        "cweijan.vscode-database-client2",
+        "cweijan.dbclient-jdbc",
+        "dbcode.dbcode",
+        "eamodio.gitlens",
+        "quarto.quarto",
+        "saber2pr.todolist",
+        "cmoog.sqlnotebook",
+        "rooveterinaryinc.roo-cline",
+        "davidanson.vscode-markdownlint",
+        "redhat.vscode-yaml",
+        "ms-vscode-remote.remote-ssh-edit",
+        "ms-python.python",
+        "ms-azuretools.vscode-containers",
+        "ms-vscode.cpptools-themes",
+        "kilocode.kilo-code",
+        "ms-vscode.cpp-devtools",
+        "ms-vscode.cpptools",
+        "ms-vscode.cpptools-extension-pack",
+        "openai.chatgpt"
+    ]
+}
