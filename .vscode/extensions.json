@@ -12,13 +12,18 @@
         "davidanson.vscode-markdownlint",
         "redhat.vscode-yaml",
         "ms-vscode-remote.remote-ssh-edit",
-        "ms-python.python",
         "ms-azuretools.vscode-containers",
         "ms-vscode.cpptools-themes",
         "kilocode.kilo-code",
         "ms-vscode.cpp-devtools",
         "ms-vscode.cpptools",
         "ms-vscode.cpptools-extension-pack",
-        "openai.chatgpt"
+        "openai.chatgpt",
+        "mhutchie.git-graph",
+        "ms-vscode.powershell",
+        "detachhead.basedpyright",
+        "ms-vscode-remote.vscode-remote-extensionpack",
+        "ms-toolsai.jupyter-renderers",
+        "christian-kohler.npm-intellisense"
     ]
 }
