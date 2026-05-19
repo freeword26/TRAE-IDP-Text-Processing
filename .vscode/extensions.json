@@ -26,6 +26,8 @@
         "christian-kohler.npm-intellisense",
         "ms-python.vscode-python-envs",
         "ms-python.debugpy",
-        "swmansion.react-native-ide"
+        "swmansion.react-native-ide",
+        "sqlfluff.vscode-sqlfluff",
+        "mtxr.sqltools"
     ]
 }
